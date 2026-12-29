@@ -11,7 +11,7 @@ on:
       - ".github/workflows/validate-skills.yml"
       - "README.md"
   push:
-    branches: [main]
+    branches: ["**"]
     paths:
       - "skills/**"
       - "shared/**"
