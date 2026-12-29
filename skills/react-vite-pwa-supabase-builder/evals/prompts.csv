@@ -1,0 +1,13 @@
+id,should_trigger,category,prompt
+01,true,explicit,"Use react-vite-pwa-supabase-builder to create a React Vite TypeScript app."
+02,true,implicit,"Build a web app using React, Vite, and TypeScript with a clean feature structure."
+03,true,backend,"Add Supabase database access to my existing Vite React project."
+04,true,backend,"Compare Appwrite and Firebase for the backend of this React Vite app."
+05,true,pwa,"Audit whether this React Vite application needs offline PWA support."
+06,true,repository,"Audit this existing React Vite repository before changing its architecture."
+07,true,debugging,"Fix the TypeScript build failure in my React Vite project and add regression coverage."
+08,true,testing,"Set up risk-based tests for the critical checkout flow in my Vite app."
+09,true,deployment,"Prepare a staging deployment for this React Vite application."
+10,false,negative,"Build a Next.js server-rendered application with no React Vite frontend."
+11,false,negative,"Write a standalone Python FastAPI backend without a web frontend."
+12,false,negative,"Create a native Android application using Kotlin only."

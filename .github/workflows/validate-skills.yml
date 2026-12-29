@@ -1,0 +1,53 @@
+name: Validate Skills
+
+on:
+  pull_request:
+    paths:
+      - "skills/**"
+      - "shared/**"
+      - "scripts/**"
+      - "tests/**"
+      - "docs/**"
+      - ".github/workflows/validate-skills.yml"
+      - "README.md"
+  push:
+    branches: ["**"]
+    paths:
+      - "skills/**"
+      - "shared/**"
+      - "scripts/**"
+      - "tests/**"
+      - "docs/**"
+      - ".github/workflows/validate-skills.yml"
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-skills-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate all skill packages
+        run: python scripts/validate_all.py
+      - name: Run validator unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Build portable skill packages
+        run: python scripts/package_skills.py --output dist
+      - name: Upload distribution packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-skill-packages
+          path: dist/*.zip
+          if-no-files-found: error

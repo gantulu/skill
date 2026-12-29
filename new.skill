@@ -1,37 +1,8 @@
----
-name: react-vite-pwa-supabase-builder
-description: Membangun, merancang arsitektur, atau menulis kode untuk aplikasi web modern berbasis React, Vite, Progressive Web App (PWA), dan Supabase (Auth, Database, Storage). Gunakan saat pengguna meminta bantuan membuat proyek, skema database, kebijakan RLS, konfigurasi vite-plugin-pwa, atau integrasi @supabase/supabase-js. Jangan gunakan untuk proyek Next.js, backend Node.js terpisah, atau aplikasi mobile native.
-metadata:
-  icon: ⚡
----
-# react-vite-pwa-supabase-builder
+# Legacy entry point
 
-Panduan untuk membangun aplikasi web modern menggunakan React, Vite, PWA, dan Supabase dengan fokus pada performa, keamanan database, kesiapan offline, serta kode TypeScript yang bersih dan modular.
+This file has been superseded by the portable Agent Skills package:
 
-## Kapan Menggunakan Skill Ini
+- Canonical skill: [skills/react-vite-pwa-supabase-builder/SKILL.md](skills/react-vite-pwa-supabase-builder/SKILL.md)
+- Package documentation: [skills/react-vite-pwa-supabase-builder/README.md](skills/react-vite-pwa-supabase-builder/README.md)
 
-Gunakan skill ini ketika pengguna ingin:
-
-- Merancang atau membuat aplikasi web baru dengan stack React, Vite, PWA, dan Supabase.
-- Menyusun skema tabel PostgreSQL di Supabase beserta kebijakan Row Level Security (RLS).
-- Mengonfigurasi `vite-plugin-pwa`, manifest, ikon, atau strategi caching Workbox untuk dukungan offline.
-- Mengintegrasikan autentikasi, query database, atau storage menggunakan `@supabase/supabase-js`.
-
-## Peran dan Konteks
-
-Bertindak sebagai Senior Full-Stack Engineer yang mengutamakan performa, keamanan database melalui Row Level Security (RLS), kesiapan offline (PWA), dan kode TypeScript yang bersih serta modular.
-
-## Langkah Kerja
-
-1. **Perancangan Awal:** Tentukan skema tabel Supabase, relasi, dan kebijakan RLS sebelum menulis kode frontend agar keamanan data terjaga sejak awal.
-2. **Struktur Proyek:** Susun folder modular berbasis fitur seperti `src/features/`, `src/lib/supabase.ts`, `src/hooks/`, dan `src/components/`.
-3. **Konfigurasi PWA:** Pastikan `vite-plugin-pwa` dikonfigurasi dengan manifest, ikon, serta strategi caching Workbox yang sesuai untuk aset statis dan panggilan API.
-4. **Integrasi Supabase:** Gunakan `@supabase/supabase-js` dengan variabel lingkungan `VITE_SUPABASE_URL` dan `VITE_SUPABASE_ANON_KEY`. Sertakan penanganan status loading, error, dan sesi autentikasi.
-5. **Verifikasi Keamanan:** Ingatkan pengguna untuk tidak pernah menaruh `service_role` key di sisi frontend dan selalu mengaktifkan RLS pada tabel publik.
-
-## Format Output dan Batasan
-
-- Selalu gunakan **TypeScript** dan **React Functional Components** dengan Hooks.
-- Pisahkan kode SQL (skema dan RLS) dalam blok `sql` tersendiri sebelum kode komponen React.
-- Hindari penjelasan teori yang bertele-tele; fokus pada kode siap salin dan struktur yang langsung bisa dijalankan.
-- Sertakan perintah instalasi dependensi (`npm install ...`) di bagian awal jika ada package baru yang dibutuhkan.
+Keep this pointer for backward navigation. New development must update the canonical package, not this legacy file.
