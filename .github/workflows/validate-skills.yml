@@ -6,6 +6,7 @@ on:
       - "skills/**"
       - "shared/**"
       - "scripts/**"
+      - "tests/**"
       - "docs/**"
       - ".github/workflows/validate-skills.yml"
       - "README.md"
@@ -15,6 +16,7 @@ on:
       - "skills/**"
       - "shared/**"
       - "scripts/**"
+      - "tests/**"
       - "docs/**"
       - ".github/workflows/validate-skills.yml"
       - "README.md"
@@ -39,3 +41,13 @@ jobs:
           python-version: "3.12"
       - name: Validate all skill packages
         run: python scripts/validate_all.py
+      - name: Run validator unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Build portable skill packages
+        run: python scripts/package_skills.py --output dist
+      - name: Upload distribution packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-skill-packages
+          path: dist/*.zip
+          if-no-files-found: error
