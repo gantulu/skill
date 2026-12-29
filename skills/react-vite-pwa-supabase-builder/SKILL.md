@@ -41,7 +41,22 @@ Use specialists only when runtime supports real delegation and parallelism impro
 
 ## Resource loading
 
-Load only relevant references: requirements/workflow; architecture/repository audit; React/Vite; adaptive backend/database; PWA/security; testing/debugging; deployment/documentation; multi-agent. See the corresponding files in `references/`.
+Load only references relevant to the current task:
+
+- [Requirements and collaboration](references/requirements.md)
+- [Full-lifecycle workflow](references/workflow.md)
+- [Application architecture](references/architecture.md)
+- [Repository audit](references/repository-audit.md)
+- [React, Vite, and TypeScript](references/react-vite.md)
+- [Adaptive backend integrations](references/adaptive-backend.md)
+- [Database and data modeling](references/database.md)
+- [PWA guidance](references/pwa.md)
+- [Security baseline](references/security.md)
+- [Risk-based testing and behavior evaluations](references/testing.md)
+- [Debugging and recovery](references/debugging.md)
+- [Deployment guardrails](references/deployment.md)
+- [Living documentation](references/documentation.md)
+- [Multi-agent orchestration](references/multi-agent.md)
 
 ## Completion criteria
 
